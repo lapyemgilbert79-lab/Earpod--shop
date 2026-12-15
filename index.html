@@ -1,0 +1,95 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Earpod Shop Uganda</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#f5f6fa;color:#172033}
+header{background:#10182b;color:white;padding:24px 18px;text-align:center}
+header h1{margin:0;font-size:30px}
+header p{color:#cbd5e1}
+nav{background:#202d48;padding:14px;text-align:center}
+nav a{color:white;text-decoration:none;margin:0 12px}
+.hero{padding:45px 20px;text-align:center;background:linear-gradient(135deg,#17233e,#344e78);color:white}
+.hero h2{font-size:30px}
+.hero p{line-height:1.6}
+.products{padding:30px 16px;max-width:1000px;margin:auto}
+.products h2{text-align:center}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.card{background:white;border-radius:14px;padding:20px;text-align:center;box-shadow:0 3px 14px #00000012}
+.product-icon{font-size:65px;background:#edf1fa;border-radius:12px;padding:20px}
+.price{font-size:22px;font-weight:bold;color:#173d78}
+button{background:#159447;color:white;border:0;padding:13px 20px;border-radius:8px;font-size:15px;font-weight:bold;cursor:pointer;width:100%}
+.info{background:white;margin:20px auto;padding:25px;max-width:950px;border-radius:12px;line-height:1.7}
+footer{background:#10182b;color:white;text-align:center;padding:25px}
+</style>
+</head>
+<body>
+<header>
+<h1>🎧 EARPOD SHOP</h1>
+<p>Your Earphones. Your Style. Your Choice.</p>
+</header>
+<nav>
+<a href="#home">Home</a>
+<a href="#products">Products</a>
+<a href="#contact">Contact</a>
+</nav>
+<section class="hero" id="home">
+<h2>Welcome to Earpod Shop Uganda</h2>
+<p>Discover your next favourite wireless listening experience.<br>Choose your model and order conveniently through WhatsApp.</p>
+<a href="#products"><button style="max-width:220px">Explore Products</button></a>
+</section>
+<section class="products" id="products">
+<h2>Our Earpod Collection</h2>
+<div class="grid">
+<div class="card">
+<div class="product-icon">🎧</div>
+<h3>AirBeat Basic</h3>
+<p>Everyday listening choice.</p>
+<p class="price">UGX 18,000</p>
+<button onclick="order('AirBeat Basic','18,000')">Order on WhatsApp</button>
+</div>
+<div class="card">
+<div class="product-icon">🎧</div>
+<h3>AirBeat Plus</h3>
+<p>Enjoy your everyday audio.</p>
+<p class="price">UGX 21,000</p>
+<button onclick="order('AirBeat Plus','21,000')">Order on WhatsApp</button>
+</div>
+<div class="card">
+<div class="product-icon">🎧</div>
+<h3>AirBeat Premium</h3>
+<p>A premium-labelled listening option.</p>
+<p class="price">UGX 23,000</p>
+<button onclick="order('AirBeat Premium','23,000')">Order on WhatsApp</button>
+</div>
+</div>
+</section>
+<section class="info">
+<h2>Why Shop With Us?</h2>
+<p>✓ Convenient WhatsApp ordering</p>
+<p>✓ Clear product prices in Ugandan Shillings</p>
+<p>✓ Direct communication before purchase</p>
+<p>Please confirm delivery arrangements and package contents before payment.</p>
+</section>
+<section class="info" id="contact">
+<h2>Contact Earpod Shop</h2>
+<p>WhatsApp: 0770710802</p>
+<p>Location: Uganda</p>
+<button onclick="window.open('https://wa.me/256770710802?text=Hello%20Earpod%20Shop%2C%20I%20would%20like%20to%20make%20an%20inquiry.','_blank')">Chat With Us</button>
+</section>
+<footer>
+<p>© 2026 Earpod Shop Uganda</p>
+<p>Thank you for shopping with us!</p>
+</footer>
+<script>
+function order(product,price){
+let message="Hello Earpod Shop! I want to order "+product+" priced at UGX "+price+". Please guide me through the order.";
+window.open("https://wa.me/256770710802?text="+encodeURIComponent(message),"_blank");
+}
+</script>
+</body>
+</html>
